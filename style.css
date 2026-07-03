@@ -1,0 +1,57 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, sans-serif;
+}
+
+body{
+  background:#111;
+  color:#fff;
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+.container{
+  width:90%;
+  max-width:900px;
+  text-align:center;
+}
+
+.container h1{
+  margin-bottom:40px;
+  font-size:40px;
+  color:#00ffcc;
+}
+
+.crypto-container{
+  display:flex;
+  justify-content:center;
+  gap:25px;
+  flex-wrap:wrap;
+}
+
+.card{
+  background:#1e1e1e;
+  padding:30px;
+  width:250px;
+  border-radius:15px;
+  box-shadow:0 0 15px rgba(0,255,204,0.3);
+  transition:0.3s;
+}
+
+.card:hover{
+  transform:translateY(-10px);
+}
+
+.card h2{
+  margin-bottom:15px;
+  color:#00ffcc;
+}
+
+.card p{
+  font-size:28px;
+  font-weight:bold;
+}
